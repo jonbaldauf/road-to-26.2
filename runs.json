@@ -152,6 +152,15 @@
       "created": "2026-11-22T20:21:28.273Z",
       "meters": 5037.24672,
       "elevM": 39.0144
+    },
+    {
+      "id": "r-2026-11-26-94fq",
+      "date": "2026-11-26",
+      "seconds": 1290,
+      "notes": "Turkey Trot in a Nor'easter",
+      "created": "2026-12-03T22:36:02.814Z",
+      "meters": 5133.80736,
+      "elevM": 12.192
     }
   ]
 }
